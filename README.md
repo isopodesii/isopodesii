@@ -1,12 +1,12 @@
 ## Wiktoria Grolik
 ---
-Studentka zaoczna informatyki na Wojskowej Akademii Technicznej. Obecnie na 5 semestrze!
+I'm a Computer Science student on System Engineering specialization. I'm aspiring Software Engineer. 
 
 ---
-### Zainteresowania
+### Main interests
 - Java
 - Spring & Spring Boot
 - Software Engineering
 ---
-### Aktualnie czytam/Uczę się
-- Spring w Akcji - Craig Walls
+### Currently I'm working on
+- .NET Project
