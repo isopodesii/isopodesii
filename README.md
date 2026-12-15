@@ -1,6 +1,6 @@
 ## Wiktoria Grolik
 ---
-I'm a Computer Science student on System Engineering specialization. I'm aspiring Software Engineer. 
+I'm a Computer Science student on System Engineering specialization.
 
 ---
 ### Main interests
